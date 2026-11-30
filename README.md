@@ -12,7 +12,4 @@ I’m passionate about empowering environments, with fast, clean & lean, and sca
 
 
 
-
-*My current "home" for next few years.*
-
 ![Miska Braun](images/travel.jpg)
